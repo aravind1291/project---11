@@ -1,0 +1,10 @@
+.login{
+    text-align: center;
+    padding-top: 150px;
+}
+body{
+    background-color: #aef0f3;
+    }
+#regis:hover{
+    cursor: pointer;
+}
